@@ -11,10 +11,7 @@
 不写代码的时候，大多在听歌，
 或者安安静静发会儿呆吧。
 
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-0A84FF?style=for-the-badge&logo=swift&logoColor=white)
-![Objective-C](https://img.shields.io/badge/Objective--C-000000?style=for-the-badge&logo=apple&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-24292E?style=flat-square&logo=swift&logoColor=F05138) ![Objective-C](https://img.shields.io/badge/Objective--C-24292E?style=flat-square&logo=apple&logoColor=white) ![Xcode](https://img.shields.io/badge/Xcode-24292E?style=flat-square&logo=xcode&logoColor=147EFB) ![Logos](https://img.shields.io/badge/Logos-24292E?style=flat-square) ![Theos](https://img.shields.io/badge/Theos-24292E?style=flat-square) ![IDA Pro](https://img.shields.io/badge/IDA%20Pro-24292E?style=flat-square)
 
 慢热，但看到有意思的想法或 Issue 都会认真回 ✨
 
