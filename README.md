@@ -4,7 +4,7 @@
 
 ### TongCore
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&multiline=true&width=360&height=90&lines=%E4%BF%9D%E6%8C%81%E7%83%AD%E7%88%B1%EF%BC%8C%E4%BF%9D%E6%8C%81%E5%A5%87%E3%80%82;%E4%B8%93%E6%B3%A8%E4%BA%8E%20iOS%20%E5%BC%80%E5%8F%91%E4%B8%8E%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE%E3%80%82;%E5%9B%A0%E5%85%B4%E8%B6%A3%E8%80%8C%E5%88%9B%E9%80%A0%EF%BC%8C%E5%9B%A0%E7%83%AD%E7%88%B1%E8%80%8C%E5%9D%9A%E6%8C%81%E3%80%82)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&multiline=true&width=360&height=90&lines=%E4%BF%9D%E6%8C%81%E7%83%AD%E7%88%B1%EF%BC%8C%E4%BF%9D%E6%8C%81%E5%A5%BD%E5%A5%87%E3%80%82;%E4%B8%93%E6%B3%A8%E4%BA%8E%20iOS%20%E5%BC%80%E5%8F%91%E4%B8%8E%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE%E3%80%82;%E5%9B%A0%E5%85%B4%E8%B6%A3%E8%80%8C%E5%88%9B%E9%80%A0%EF%BC%8C%E5%9B%A0%E7%83%AD%E7%88%B1%E8%80%8C%E5%9D%9A%E6%8C%81%E3%80%82)](https://git.io/typing-svg)
 
 <p align="center">
 🌱 INTJ · iOS / Swift / 开源
