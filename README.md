@@ -18,8 +18,8 @@
 </p>
 
 <p align="center">
-![Swift](https://img.shields.io/badge/Swift-24292E?style=flat-square&logo=swift&logoColor=F05138) ![Objective-C](https://img.shields.io/badge/Objective--C-24292E?style=flat-square&logo=apple&logoColor=white) ![Xcode](https://img.shields.io/badge/Xcode-24292E?style=flat-square&logo=xcode&logoColor=147EFB) ![Logos](https://img.shields.io/badge/Logos-24292E?style=flat-square) ![Theos](https://img.shields.io/badge/Theos-24292E?style=flat-square) ![IDA Pro](https://img.shields.io/badge/IDA%20Pro-24292E?style=flat-square)<br>
-![Rust](https://img.shields.io/badge/Rust-24292E?style=flat-square&logo=rust&logoColor=DEA584) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-24292E?style=flat-square&logo=githubactions&logoColor=2088FF) ![Linux](https://img.shields.io/badge/Linux-24292E?style=flat-square&logo=linux&logoColor=FCC624)
+<img alt="Swift" src="https://img.shields.io/badge/Swift-24292E?style=flat-square&logo=swift&logoColor=F05138"> <img alt="Objective-C" src="https://img.shields.io/badge/Objective--C-24292E?style=flat-square&logo=apple&logoColor=white"> <img alt="Xcode" src="https://img.shields.io/badge/Xcode-24292E?style=flat-square&logo=xcode&logoColor=147EFB"> <img alt="Logos" src="https://img.shields.io/badge/Logos-24292E?style=flat-square"> <img alt="Theos" src="https://img.shields.io/badge/Theos-24292E?style=flat-square"> <img alt="IDA Pro" src="https://img.shields.io/badge/IDA%20Pro-24292E?style=flat-square"><br>
+<img alt="Rust" src="https://img.shields.io/badge/Rust-24292E?style=flat-square&logo=rust&logoColor=DEA584"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-24292E?style=flat-square&logo=githubactions&logoColor=2088FF"> <img alt="Linux" src="https://img.shields.io/badge/Linux-24292E?style=flat-square&logo=linux&logoColor=FCC624">
 </p>
 
 <p align="center">
