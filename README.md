@@ -4,18 +4,30 @@
 
 ### TongCore
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=%E4%BF%9D%E6%8C%81%E7%83%AD%E7%88%B1%EF%BC%8C%E4%BF%9D%E6%8C%81%E5%A5%BD%E5%A5%87%E3%80%82;%E4%B8%93%E6%B3%A8%E4%BA%8E%20iOS%20%E5%BC%80%E5%8F%91%E4%B8%8E%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE%E3%80%82;%E5%9B%A0%E5%85%B4%E8%B6%A3%E8%80%8C%E5%88%9B%E9%80%A0%EF%BC%8C%E5%9B%A0%E7%83%AD%E7%88%B1%E8%80%8C%E5%9D%9A%E6%8C%81%E3%80%82)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=%E4%BF%9D%E6%8C%81%E7%83%AD%E7%88%B1%EF%BC%8C%E4%BF%9D%E6%8C%81%E5%A5%87%E3%80%82;%E4%B8%93%E6%B3%A8%E4%BA%8E%20iOS%20%E5%BC%80%E5%8F%91%E4%B8%8E%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE%E3%80%82;%E5%9B%A0%E5%85%B4%E8%B6%A3%E8%80%8C%E5%88%9B%E9%80%A0%EF%BC%8C%E5%9B%A0%E7%83%AD%E7%88%B1%E8%80%8C%E5%9D%9A%E6%8C%81%E3%80%82)](https://git.io/typing-svg)
 
-🌱 INTJ/iOS / Swift / 开源
-写点自己顺手的 iOS 应用和工具，
-也常往系统底层翻翻，做些逆向与安全研究
-不写代码的时候，大多在听歌，
+<p align="center">
+🌱 INTJ · iOS / Swift / 开源
+</p>
+
+<p align="center">
+写点自己顺手的 iOS 应用和工具，<br>
+也常往系统底层翻翻，做些逆向与安全研究<br>
+不写代码的时候，大多在听歌，<br>
 或者安安静静发会儿呆吧。
+</p>
 
-![Swift](https://img.shields.io/badge/Swift-24292E?style=flat-square&logo=swift&logoColor=F05138) ![Objective-C](https://img.shields.io/badge/Objective--C-24292E?style=flat-square&logo=apple&logoColor=white) ![Xcode](https://img.shields.io/badge/Xcode-24292E?style=flat-square&logo=xcode&logoColor=147EFB) ![Logos](https://img.shields.io/badge/Logos-24292E?style=flat-square) ![Theos](https://img.shields.io/badge/Theos-24292E?style=flat-square) ![IDA Pro](https://img.shields.io/badge/IDA%20Pro-24292E?style=flat-square) ![Rust](https://img.shields.io/badge/Rust-24292E?style=flat-square&logo=rust&logoColor=DEA584) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-24292E?style=flat-square&logo=githubactions&logoColor=2088FF) ![Linux](https://img.shields.io/badge/Linux-24292E?style=flat-square&logo=linux&logoColor=FCC624)
+<p align="center">
+![Swift](https://img.shields.io/badge/Swift-24292E?style=flat-square&logo=swift&logoColor=F05138) ![Objective-C](https://img.shields.io/badge/Objective--C-24292E?style=flat-square&logo=apple&logoColor=white) ![Xcode](https://img.shields.io/badge/Xcode-24292E?style=flat-square&logo=xcode&logoColor=147EFB) ![Logos](https://img.shields.io/badge/Logos-24292E?style=flat-square) ![Theos](https://img.shields.io/badge/Theos-24292E?style=flat-square) ![IDA Pro](https://img.shields.io/badge/IDA%20Pro-24292E?style=flat-square)<br>
+![Rust](https://img.shields.io/badge/Rust-24292E?style=flat-square&logo=rust&logoColor=DEA584) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-24292E?style=flat-square&logo=githubactions&logoColor=2088FF) ![Linux](https://img.shields.io/badge/Linux-24292E?style=flat-square&logo=linux&logoColor=FCC624)
+</p>
 
+<p align="center">
 慢热，但看到有意思的想法或 Issue 都会认真回 ✨
+</p>
 
+<p align="center">
 因兴趣而创造，因热爱而坚持。
+</p>
 
 </div>
