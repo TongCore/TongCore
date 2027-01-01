@@ -31,20 +31,3 @@
 </p>
 
 </div>
-
----
-
-<div align="center">
-
-### [荔枝音乐 · TingyuFM](https://github.com/TongCore/TingyuFM)
-
-给自己的 iOS 音乐播放器写了个登录小剧场。<br>
-输入邮箱时有人探头偷看，轮到验证码，猜猜谁会偷偷伸手？
-
-<a href="https://github.com/TongCore/TingyuFM">
-  <img src="https://raw.githubusercontent.com/TongCore/TongCore/main/assets/TingyuFM-editor.gif" width="888" alt="荔枝音乐登录小剧场，左侧为 Swift 源码，右侧为四个角色的互动动画预览">
-</a>
-
-[查看项目](https://github.com/TongCore/TingyuFM) · [高清演示 · 18 秒](https://raw.githubusercontent.com/TongCore/TongCore/main/assets/TingyuFM-editor.mp4) · [下载最新版](https://github.com/TongCore/TingyuFM/releases/latest)
-
-</div>
